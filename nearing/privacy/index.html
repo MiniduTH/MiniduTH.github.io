@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nearing privacy policy</title>
+<meta name="description" content="Privacy policy for Nearing, an Android app that rings an alarm when you get near a place. It explains what location data the app uses, that it stays on the phone, and which map and search services the app contacts. A plain, readable legal page with a short summary at the top.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1716);--ink:light-dark(#10201e,#e4eeec);--soft:light-dark(#4a5e5b,#a9bcb8);--band:light-dark(#0f766e,#0c3d39);--bandink:#f2fbfa;--tint:light-dark(#e7f5f3,#13312e);--line:light-dark(#d6e4e1,#24403c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+header{background:var(--band);color:var(--bandink);padding:56px 20px 48px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+header p{margin:0;font-size:18px;max-width:60ch;opacity:.92}
+.meta{margin-top:18px;font-size:14px;opacity:.8}
+.summary{background:var(--tint);padding:28px 20px}
+.summary ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.summary li{padding-left:28px;position:relative}
+.summary li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:50%;background:#14b8a6}
+main{padding:12px 20px 64px}
+h2{font-size:22px;line-height:1.25;margin:40px 0 10px}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{max-width:68ch}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.note{color:var(--soft);font-size:15px}
+.blank{display:inline-block;border-bottom:2px solid var(--soft);min-width:16em;color:var(--soft)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Nearing privacy policy</h1>
+<p>Nearing is an Android app that rings an alarm when you reach or leave a place you chose. Your location stays on your phone.</p>
+<p class="meta">Effective 14 December 2026 · applies to Nearing for Android (com.miniduth.nearing)</p>
+</div></header>
+
+<section class="summary"><div class="wrap"><ul>
+<li>Nearing has no account and no server of its own. We never receive your location, your alarms or anything else about you.</li>
+<li>Your precise location is read on your phone, compared with your alarms on your phone, and never uploaded or shared.</li>
+<li>Nearing uses location in the background, even when the app is closed or not in use, but only while at least one alarm is on, and it shows a "Tracking" notification the whole time.</li>
+<li>To show maps, suggest places and draw text, the app contacts OpenStreetMap, Photon and Google Fonts. They see what any website would, such as your IP address, and never your position.</li>
+<li>No ads, no analytics, no tracking SDKs, and nothing is sold.</li>
+</ul></div></section>
+
+<main><div class="wrap">
+
+<h2>What Nearing keeps on your phone</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>Where it goes</th></tr></thead>
+<tbody>
+<tr><td>Precise and approximate location</td><td>To tell how close you are to each alarm's place and ring at the right moment, and to show "you are here" on the map</td><td>Stays on the phone. Not stored as a history: only the latest reading is used.</td></tr>
+<tr><td>Your alarms (name, place on the map, radius, arrive or leave, sound, on or off)</td><td>So your alarms work and are still there next time</td><td>Stays on the phone</td></tr>
+<tr><td>Settings (sound, vibration, theme and similar choices)</td><td>To remember how you set up the app</td><td>Stays on the phone</td></tr>
+</tbody>
+</table>
+<p>If you have turned on Android's own backup, Android may include Nearing's alarms and settings in your device backup to your Google account. That backup is managed by Google and your phone's settings, not by Nearing.</p>
+
+<h2>Background location</h2>
+<p>An alarm that should ring when you arrive somewhere has to know where you are while the phone is locked or Nearing is closed. So, if you allow it, Nearing reads your location in the background.</p>
+<ul>
+<li>It only does this while at least one alarm is switched on. When every alarm is off, tracking stops.</li>
+<li>While it tracks, Android shows a "Tracking" notification, so you always know.</li>
+<li>Before Android asks you, Nearing explains this on screen, and you can say "Not now". Alarms then only work while the app is open.</li>
+<li>Background location is used only to ring your alarms. It is never uploaded, shared or used for ads.</li>
+</ul>
+
+<h2>Services the app contacts</h2>
+<p>These are the only places Nearing sends anything to. Each request comes straight from your phone, so the service sees your phone's IP address and basic device information, as it would for any website.</p>
+<h3>OpenStreetMap map tiles</h3>
+<p>Map pictures are downloaded from the OpenStreetMap Foundation's tile servers (tile.openstreetmap.org). They see which map area you are looking at. Tiles are cached on the phone so the same area isn't downloaded again.</p>
+<h3>Photon place search</h3>
+<p>When you type a place name, Nearing sends the words you typed to Photon (photon.komoot.io), a free search service by komoot built on OpenStreetMap data. To rank nearby places first, it also sends the middle of the map you are looking at, rounded to about one kilometre. Your own position and your alarms are not sent.</p>
+<h3>Google Fonts</h3>
+<p>The first time the app needs its typeface, it downloads it from Google Fonts (fonts.gstatic.com) and keeps a copy on the phone. Google sees that a font was requested, and nothing about you or your location.</p>
+<p class="note">These services have their own privacy policies, which apply to what they receive.</p>
+
+<h2>What Nearing doesn't do</h2>
+<ul>
+<li>It has no sign-in and collects no name, email address, contacts, photos or files.</li>
+<li>It has no advertising, analytics or crash-reporting tools.</li>
+<li>It doesn't sell or share your data, and doesn't use it for anything except ringing your alarms.</li>
+</ul>
+
+<h2>Permissions</h2>
+<table class="stack">
+<thead><tr><th>Permission</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td>Location (precise, approximate and all the time)</td><td>Ringing alarms when you near a place, including with the screen off</td></tr>
+<tr><td>Notifications</td><td>The "Tracking" notice and the alarm itself</td></tr>
+<tr><td>Foreground service (location)</td><td>Keeping tracking running reliably while an alarm is on</td></tr>
+<tr><td>Full-screen alarm</td><td>Showing Stop and Snooze over the lock screen when an alarm rings</td></tr>
+<tr><td>Start at boot</td><td>Resuming your switched-on alarms after the phone restarts</td></tr>
+<tr><td>Battery optimisation exemption (you choose)</td><td>Stopping Android from pausing tracking on long trips</td></tr>
+<tr><td>Internet</td><td>Map tiles, place search and the typeface</td></tr>
+<tr><td>Vibrate and wake lock</td><td>A ringing alarm that vibrates and turns the screen on</td></tr>
+</tbody>
+</table>
+<p>You can change any of these in your phone's settings at any time.</p>
+
+<h2>Deleting your data</h2>
+<p>In Nearing, Settings › Delete my data wipes every alarm and setting from the phone and stops tracking. Uninstalling Nearing does the same. Because Nearing never sends your data to us, there is nothing held anywhere else to delete.</p>
+
+<h2>Children</h2>
+<p>Nearing is not directed at children under 13 and doesn't knowingly collect anything from them. It collects nothing from anyone beyond what this page describes, all of which stays on the phone.</p>
+
+<h2>Changes</h2>
+<p>If Nearing starts handling data differently, this page will be updated before that version of the app is released, and the date at the top will change.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <span class="blank">contact email to be added</span></p>
+
+</div></main>
+</body>
+</html>
